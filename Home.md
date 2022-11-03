@@ -3,6 +3,7 @@
 * Admin
 * Approver
 * Slush-Admin
+* Registration-Admin
 * User
 
 ## Image Upload
@@ -25,6 +26,9 @@
 * Overview images
 * Admin UI -> Adding/editing user
 * Slideshow-Website (With token)
+### Registration
+* Checklist
+* Firstname, Lastname, Parent-Letter, T-Shirt (type and size), project, payed?, is checked in?
 
 ## API 
 ### Slush-Mashine
@@ -40,4 +44,4 @@
 }`
 
 # Nice To Have
-Coming soon
+* Micro booking like "Workshops"
