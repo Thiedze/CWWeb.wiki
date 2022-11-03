@@ -13,6 +13,7 @@
 ## Push-Notification
 * Receiving not only about wireless lan
 * Sending only over the RT-Labor wireless lan
+* MQTT notification
 
 ## UI
 ### Slush-Mashine
