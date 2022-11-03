@@ -18,7 +18,7 @@
 * MQTT notification
 
 ## UI
-### Slush-Mashine
+### Slush-Machine
 * Display left and right tank
 * Flavor, fill level and status (empty, freezing, ready to drink)
 * Admin UI -> Set status and flavor
@@ -32,7 +32,7 @@
 * Firstname, Lastname, Parent-Letter, T-Shirt (type and size), project, payed?, is checked in?
 
 ## API 
-### Slush-Mashine
+### Slush-Machine
 * Rest-API
 `{
 "date": "09/11/2022T21:45:34",
