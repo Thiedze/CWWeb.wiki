@@ -4,6 +4,7 @@
 * Approver
 * Slush-Admin
 * Registration-Admin
+* Notification-Admin
 * User
 
 ## Image Upload
