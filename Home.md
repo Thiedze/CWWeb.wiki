@@ -19,7 +19,7 @@
 ### Slush-Mashine
 * Display left and right tank
 * Flavor, fill level and status (empty, freezing, ready to drink)
-* Admin UI -> Set status
+* Admin UI -> Set status and flavor
 ### Image Upload
 * Approval page
 * Overview images
