@@ -35,7 +35,7 @@
 ### Slush-Machine
 * Rest-API
 `{
-"timestamp": "09/11/2022T21:45:34",
+"timestamp": "09/11/2022 21:45:34",
 "points": [450,678,234,765]
 }`
 
